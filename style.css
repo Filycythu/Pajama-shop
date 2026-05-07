@@ -1,0 +1,56 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+html { scroll-behavior: smooth; }
+body { background-color: #fff9fb; color: #444; }
+
+nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 15px 8%; background: #fff; position: sticky; top: 0; z-index: 1000;
+    box-shadow: 0 2px 10px rgba(255, 182, 193, 0.2);
+}
+.logo { font-family: 'Comfortaa', cursive; color: #ff8fa3; font-size: 1.4rem; font-weight: bold; }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { text-decoration: none; color: #666; font-weight: 500; }
+
+.hero {
+    height: 50vh; background: linear-gradient(rgba(255,255,255,0.4), rgba(255,255,255,0.4)), url('https://tse2.mm.bing.net/th/id/OIP.I4gmOMZnEwSu1bQrL5_GuQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3');
+    background-size: cover; background-position: center;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+}
+
+.shop-section { padding: 50px 8%; text-align: center; }
+.product-container { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 25px; 
+}
+
+.product-card {
+    background: #fff; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 5px 15px rgba(255, 143, 163, 0.1); border: 1px solid #ffe6eb;
+}
+.product-card img { width: 80%; height: 280px; object-fit: cover; }
+.product-info { padding: 20px; text-align: left; }
+.price { font-size: 1.3rem; color: #ff758f; font-weight: bold; }
+
+.selection { margin-top: 10px; }
+select { width: 100%; padding: 8px; border-radius: 10px; border: 1px solid #eee; margin-top: 5px; }
+
+.color-options { display: flex; gap: 10px; margin-top: 5px; }
+.color-options label { width: 25px; height: 25px; border-radius: 50%; cursor: pointer; border: 2px solid #fff; box-shadow: 0 0 3px rgba(0,0,0,0.1); }
+input[type="radio"]:checked + label { border-color: #ff8fa3; transform: scale(1.1); }
+
+.order-btn {
+    width: 100%; margin-top: 15px; padding: 10px; border: none; background: #ffb6c1;
+    color: white; border-radius: 10px; cursor: pointer; font-weight: 600;
+}
+
+.contact-area { padding: 50px 8%; background: #fff; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.order-form-container { background: #fff9fb; padding: 25px; border-radius: 20px; border: 1px solid #ffe6eb; }
+input, textarea { width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 10px; border: 1px solid #eee; outline: none; }
+.submit-btn { width: 100%; padding: 15px; background: #ff8fa3; color: white; border: none; border-radius: 50px; cursor: pointer; font-weight: bold; }
+
+@media (max-width: 768px) {
+    .contact-grid { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+}

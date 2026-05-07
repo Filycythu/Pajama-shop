@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pajama Dreams | Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">🌸 Cloudy Dreams</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Sweet Dreams Start Here ✨</h1>
+            <p>သက်တောင့်သက်သာရှိပြီး ချစ်စရာကောင်းသော ညဝတ်အင်္ကျီများ</p>
+            <a href="#shop" class="btn-main">အခုပဲ ဝယ်ယူမယ်</a>
+        </div>
+    </header>
+
+    <section id="shop" class="shop-section">
+        <h2 class="section-title">Our Collection 🎀</h2>
+        
+        <div class="product-container">
+            <div class="product-card">
+                <img src="https://i.pinimg.com/originals/81/95/01/81950192a0fc4dceac196b4ba5e339c2.jpg" alt="Pajama">
+                <div class="product-info">
+                    <h3>Silk Pajama Set</h3>
+                    <p class="price">28,500 MMK</p>
+                    <div class="selection">
+                        <label>Size:</label>
+                        <select id="size-1">
+                            <option value="S">S</option><option value="M">M</option><option value="L">L</option>
+                        </select>
+                    </div>
+                    <div class="selection">
+                        <label>Color:</label>
+                        <div class="color-options">
+                            <input type="radio" name="color-1" value="Pink" id="p1-pink" checked>
+                            <label for="p1-pink" style="background:#ffb6c1;"></label>
+                            <input type="radio" name="color-1" value="White" id="p1-white">
+                            <label for="p1-white" style="background:#fffdd0;"></label>
+                        </div>
+                    </div>
+                    <button class="order-btn" onclick="prepareOrder('Silk Ribbon Set', 'size-1', 'color-1')">Order Now 🛍️</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://i5.walmartimages.com/seo/Feimerou-Cute-Pajama-Sets-for-Women-Satin-Button-Down-2-Piece-Silk-Pjs-Shorts-Pajamas-Set-Soft-Comfort-Printed-Loungewear-Sleepwear-Friday-Flash-Deal_ea39fd73-8c5e-49a1-8b13-8dd24b8258e8.e69322ecea6f35a1ca83af78fada24d7.jpeg" alt="Pajama">
+                <div class="product-info">
+                    <h3>Poka Dot Cotton Set</h3>
+                    <p class="price">25,000 MMK</p>
+                    <div class="selection">
+                        <label>Size:</label>
+                        <select id="size-2">
+                            <option value="Free Size">Free Size</option><option value="XL">XL</option>
+                        </select>
+                    </div>
+                    <div class="selection">
+                        <label>Color:</label>
+                        <div class="color-options">
+                            <input type="radio" name="color-2" value="Blue" id="p2-blue" checked>
+                            <label for="p2-blue" style="background:#add8e6;"></label>
+                            <input type="radio" name="color-2" value="Grey" id="p2-grey">
+                            <label for="p2-grey" style="background:#ccc;"></label>
+                        </div>
+                    </div>
+                    <button class="order-btn" onclick="prepareOrder('Cozy Bear Cotton', 'size-2', 'color-2')">Order Now 🛍️</button>
+                     </div>
+            </div>
+
+            </div>
+    </section>
+
+    <section id="contact" class="contact-area">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Contact Us ✉️</h3>
+                <p>📍 အမှတ်(၁၁၆၀)၊အောင်သုခ(၂၁)လမ်း၊သာကေတမြိုနယ်၊ရန်ကုန်။</p>
+                <p>📞 09 691459651</p>
+                <p>✉️ thuthusanloli@gmail.com</p>
